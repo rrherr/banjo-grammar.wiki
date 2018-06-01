@@ -2,7 +2,7 @@
 - [Lesson on making your own arrangement of a melody](https://www.banjohangout.org/archive/82359)
 - [Playing by ear](https://www.banjohangout.org/archive/90426)
 
-### Context-Free Grammar
+### Context-Free Grammars
 - Allison Parrish, [Recursion and Context-Free Grammars](http://www.decontextualize.com/teaching/rwet/recursion-and-context-free-grammars/), [Tracery and Python](https://github.com/aparrish/rwet/blob/master/tracery-and-python.ipynb)
 - Daniel Shiffman, [Context-Free Grammar](http://shiffman.net/a2z/cfg/)
 - Gary Bernhardt, [Computation Explained Briskly,
@@ -17,7 +17,7 @@
 - Tero Parviainen, [How Generative Music Works](https://teropa.info/loop/)
 
 ### "How do we get diversity *back* into bluegrass?"
-- [Rhiannon Giddens Keynote Address](https://ibma.org/rhiannon-giddens-keynote-address-ibma-business-conference-2017-video-and-text/) – International Bluegrass Music Association Business Conference 2017
+- Rhiannon Giddens, [Keynote Address – International Bluegrass Music Association Business Conference 2017](https://ibma.org/rhiannon-giddens-keynote-address-ibma-business-conference-2017-video-and-text/)
 
 ### Inspiration
 - [Simone Giertz:](https://www.ted.com/talks/simone_giertz_why_you_should_make_useless_things/transcript) "I've carved out this little niche for myself on the internet as an inventor of useless machines, because as we all know, the easiest way to be at the top of your field is to choose a very small field."
@@ -43,5 +43,5 @@
 - [pretty_midi](https://github.com/craffel/pretty-midi)
 
 ### Rhythms
-- [Why is son clave so awesome?](http://www.ethanhein.com/wp/2013/why-is-son-clave-so-awesome/)
-- [The Rhythm that Conquered the World: What Makes a "Good" Rhythm Good?](http://www-cgrl.cs.mcgill.ca/~godfried/publications/Percussive-Notes-Web.pdf)
+- Ethan Hein, [Why is son clave so awesome?](http://www.ethanhein.com/wp/2013/why-is-son-clave-so-awesome/)
+- Godfried Toussaint, [The Rhythm that Conquered the World: What Makes a "Good" Rhythm Good?](http://www-cgrl.cs.mcgill.ca/~godfried/publications/Percussive-Notes-Web.pdf)
