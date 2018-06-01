@@ -31,7 +31,7 @@
 - [Performance RNN: Generating Music with Expressive Timing and Dynamics](https://magenta.tensorflow.org/performance-rnn)
 - [Song2Guitar: A Difficulty-Aware Arrangment System for Generating Guitar Solo Covers from Polyphonic Audio of Popular Music](https://twitter.com/rrherr/status/935582868209848320)
 - [A Universal Music Translation Network](https://www.youtube.com/watch?v=gn7T9hSMAJ0)
-- [Music Style Transfer: A Position Paper](https://arxiv.org/pdf/1803.06841.pdf)
+- [Music Style Transfer: A Position Paper](https://arxiv.org/abs/1803.06841)
 
 ### Python grammar libraries
 - [NLTK](http://www.nltk.org/)
