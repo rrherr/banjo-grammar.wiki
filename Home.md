@@ -43,6 +43,10 @@
 - [music21](https://github.com/cuthbertLab/music21)
 - [pretty_midi](https://github.com/craffel/pretty-midi)
 
-### Rhythms
+### Syncopated rhythms
 - Ethan Hein, [Why is son clave so awesome?](http://www.ethanhein.com/wp/2013/why-is-son-clave-so-awesome/)
 - Godfried Toussaint, [The Rhythm that Conquered the World: What Makes a "Good" Rhythm Good?](http://www-cgrl.cs.mcgill.ca/~godfried/publications/Percussive-Notes-Web.pdf)
+
+### Visual art with context-free grammars
+- [contextfreeart.org](https://www.contextfreeart.org/)
+- [@tinyspires](https://twitter.com/tinyspires)
